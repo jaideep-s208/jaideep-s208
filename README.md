@@ -75,8 +75,6 @@ A Java-based application focused on task management and backend development.
 
 ---
 
-## 📊 GitHub Statistics
-
 
 ## 📊 GitHub Statistics
 
