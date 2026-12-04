@@ -77,9 +77,12 @@ A Java-based application focused on task management and backend development.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaideep-s208&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaideep-s208&layout=compact&theme=tokyonight&hide_border=true)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jaideep-s208&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jaideep-s208&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=jaideep-s208&theme=tokyonight&hide_border=true)
 
