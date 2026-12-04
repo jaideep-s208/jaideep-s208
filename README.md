@@ -1,51 +1,52 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jaideep%20Singh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Jaideep%20Singh\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%"/>
+# 👋 Hi, I'm Jaideep Singh
 
 ### Java Backend Developer | Software Engineer | Problem Solver
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Learning+Data+Structures+%26+Algorithms;Exploring+System+Design;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Building+Backend+Applications;Learning+Data+Structures+%26+Algorithms;Exploring+System+Design;Turning+Ideas+Into+Code)" alt="Typing SVG"/>
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=JAIDEEP%20SINGH&fontSize=45&fontColor=ffffff&animation=fadeIn)
 
-\
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&width=600&lines=Java+Backend+Developer;Building+Backend+Applications;Learning+Data+Structures+%26+Algorithms;Exploring+System+Design)
 
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/jaideep-s208)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jaideep-singh-45b6a1134/)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering graduate (2023).
+- 🎓 Computer Science Engineering Graduate (2023).
 - 📚 Currently pursuing M.Tech in Computer Science.
-- 💻 Focused on Java Backend Development and Software Engineering.
+- 💻 Focused on Java Backend Development.
 - 🧠 Practicing Data Structures and Algorithms.
-- 🚀 Interested in building scalable and reliable backend systems.
-- 🌱 Currently exploring Spring Boot, System Design and Database Management.
-- ☁️ Exploring cloud technologies and AWS.
+- 🚀 Interested in scalable backend applications.
+- 🌱 Currently learning Spring Boot and System Design.
+- ☁️ Exploring AWS and cloud technologies.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,python,cpp,mysql](https://skillicons.dev/icons?i=java,python,cpp,mysql)" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Backend Development & Databases
+**Backend & Database**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=spring,mysql,neo4j](https://skillicons.dev/icons?i=spring,mysql,neo4j)" />
-\</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
-### Tools & Technologies
+**Tools & Technologies**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,idea,vscode,linux](https://skillicons.dev/icons?i=git,github,docker,idea,vscode,linux)" />
-\</p>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-### Core Computer Science
+---
+
+## 🧠 Core Computer Science
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
@@ -58,56 +59,29 @@
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%">
-
 ### 🔍 User Transaction Relationship Visualization System
 
 A graph-based investigation system to identify suspicious user relationships and transaction patterns.
 
-**Tech Stack:**
+**Technologies:** Java 17, Spring Boot, Neo4j, Docker, vis-network.
 
-- Java 17
-- Spring Boot
-- Neo4j
-- Docker
-- vis-network
-
-[View Repository →](https://github.com/jaideep-s208/relationship-fraud-detection)
-
-\</td> \<td width="50%">
+[View Project →](https://github.com/jaideep-s208/relationship-fraud-detection)
 
 ### 📋 Task Management System
 
 A Java-based application focused on task management and backend development.
 
-**Tech Stack:**
-
-- Java
-- Backend Development
-
-[View Repository →](https://github.com/jaideep-s208/task-management-system)
-
-\</td>
-\</tr>
-\</table>
+[View Project →](https://github.com/jaideep-s208/task-management-system)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaideep-s208&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=jaideep-s208&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=jaideep-s208\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaideep-s208&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jaideep-s208&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jaideep-s208\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=jaideep-s208&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jaideep-s208\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=jaideep-s208&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -123,26 +97,12 @@ A Java-based application focused on task management and backend development.
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jaideep-singh-45b6a1134/)
 
-\<a href="[https://www.linkedin.com/in/jaideep-singh-45b6a1134/](https://www.linkedin.com/in/jaideep-singh-45b6a1134/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-\</a>
-
-\<a href="[https://github.com/jaideep-s208](https://github.com/jaideep-s208)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/jaideep-s208)
 
 ---
 
-\<div align="center">
-
 ### 💡 Consistency. Curiosity. Continuous Growth.
 
-*Learning today. Building tomorrow.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+*Learning today. Building tomorrow.* ⭐
